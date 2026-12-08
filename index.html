@@ -2,334 +2,315 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Portfolio</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="HTML" name="keywords">
-    <meta content="HTML" name="description">
+    <title>Anila Thomas — Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Portfolio of Anila Thomas — Python, ML and AI developer, web developer and UI/UX designer.">
+    <meta name="theme-color" content="#ffffff">
 
-    <!-- Favicon -->
     <link href="./favicon.png" rel="icon">
 
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
 
-    <!-- Font Awesome -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-
-    <!-- Libraries Stylesheet -->
-    <!-- <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet"> -->
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-
-    <!-- Customized Bootstrap Stylesheet -->
     <link href="./styles.css" rel="stylesheet">
-    
-    <script type="text/javascript"
-        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-</script>
-        <script type="text/javascript">
-        (function(){
-            emailjs.init({
-                publicKey: "mOaTYdWFtPk7sb_9Y",
-            });
-        })();
-        </script>
-<script src="./script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+    <script src="./script.js" defer></script>
 </head>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="51">
-    <!-- Loading Animation -->
-<div id="loading">
-    <div class="loading-content">
-        <div class="loader">
-            <div class="loader-circle"></div>
-            <div class="loader-circle"></div>
-            <div class="loader-circle"></div>
+<body>
+    <!-- Navigation -->
+    <header class="nav" id="nav">
+        <div class="nav__inner wrap">
+            <a href="#home" class="brand" aria-label="Anila Thomas — home">
+                <!-- <span class="brand__mark">AT</span> -->
+                <span class="brand__name">Anila Thomas</span>
+            </a>
+
+            <nav class="nav__links" id="navLinks" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#qualification">Experience</a>
+                <a href="#skill">Skills</a>
+                <a href="#service">Services</a>
+                <a href="#portfolio">Projects</a>
+                <a href="#contact">Contact</a>
+                <a href="https://mail.google.com/mail/u/0/?fs=1&to=anilathomas2019@gmail.com&su=Msg+from+Resume&body=Hello,&tf=cm" target="_blank" rel="noopener" class="btn btn--dark nav__cta">Hire Me</a>
+            </nav>
+
+            <button class="nav__toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span>
+            </button>
         </div>
-        <div class="loading-text"></div>
-    </div>
-</div>
-    <!-- Navbar Start -->
-    <nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-lg-5">
-        <a href="#" onclick="setTimeout(() => { location.reload(); }, 1500);" class="navbar-brand ml-lg-3">
-            <h1 class="m-0 display-5" style="color: #fff;"><span class="text-primary">Anila</span>Thomas</h1>
-        </a>
-        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse px-lg-3" id="navbarCollapse">
-            <div class="navbar-nav m-auto py-0">
-                <a href="#home" class="nav-item nav-link active fade-up-element delay-1" onclick="document.getElementById('home').scrollIntoView({behavior: 'smooth'});">Home</a>
-                <a href="#about" class="nav-item nav-link fade-up-element delay-2" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'});">About</a>
-                <a href="#qualification" class="nav-item nav-link fade-up-element delay-3" onclick="document.getElementById('qualification').scrollIntoView({behavior: 'smooth'});">Quality</a>
-                <a href="#skill" class="nav-item nav-link fade-up-element delay-4" onclick="document.getElementById('skill').scrollIntoView({behavior: 'smooth'});">Skills</a>
-                <a href="#service" class="nav-item nav-link fade-up-element delay-3" onclick="document.getElementById('service').scrollIntoView({behavior: 'smooth'});">Services</a>
-                <a href="#portfolio" class="nav-item nav-link fade-up-element delay-2" onclick="document.getElementById('portfolio').scrollIntoView({behavior: 'smooth'});">Projects</a>
-                <a href="#contact" class="nav-item nav-link fade-up-element delay-1" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'});">Contact</a>
-                 <!-- <a href="#testimonial" class="nav-item nav-link">Review</a>  -->
-                <!-- <a href="#blog" class="nav-item nav-link">Blog</a> -->
+        <span class="nav__progress" id="scrollProgress" aria-hidden="true"></span>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero__bg" id="heroBg" aria-hidden="true">
+                <span class="hero__ring hero__ring--a"></span>
+                <span class="hero__ring hero__ring--b"></span>
             </div>
-            <a href="https://mail.google.com/mail/u/0/?fs=1&to=anilathomas2019@gmail.com&su=Msg+from+Resume&body=Hello,&tf=cm" target="_blank" class="fade-up-element delay-4 btn btn-outline-primary d-none d-lg-block">Hire Me</a>
-        </div>
-    </nav>
-    <!-- Navbar End -->
-    <!-- <!- Header Start --> 
-    <div class="container-fluid bg-primary d-flex align-items-center mb-5 py-5" id="home" style="min-height: 100vh;">
-        <div class="container">
 
-            <div class="row align-items-center">
-                <!-- <div class="col-lg-5 px-5 pl-lg-0 pb-5 pb-lg-0"> -->
-                    <!-- <img class="img-fluid w-100 rounded-circle shadow-sm" src="./collage.jpg" alt=""> -->
-                <!-- </div> -->
-                <div class="col-lg-7 text-center text-lg-left ">
-                    <h3 class="text-black font-weight-normal mb-3 fade-up-element text-dark font-weight-medium " >Hello,I'm</h3>
-                    <h1 class="display-3 text-uppercase text-primary1 mb-2 fade-up-element delay-2 text-dark" >Anila Thomas</h1>
-                    <h1 class="typed-text-output d-inline font-weight-lighter text-dark fade-up-element delay-3"></h1>
-                    <div class="typed-text d-none " id="developer">Python Developer, ML Developer, AI Developer, Web Developer, UI/UX Designer, Full-stack Developer</div>
+            <div class="wrap hero__grid">
+                <div class="hero__text" id="heroText">
+                    <p class="eyebrow intro" style="--i:0">Hello, I'm</p>
+                    <h1 class="hero__name" aria-label="Anila Thomas">
+                        <span class="split" data-split="Anila"></span><br>
+                        <span class="split" data-split="Thomas"></span><span class="dot intro" style="--i:6">.</span>
+                    </h1>
 
-                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start pt-5 ">
-                        <a href="./Anila Thomas Resume.pdf" class="btn btn-outline-light mr-5 fade-up-element delay-2 text-dark font-weight-medium" download="Anila Thomas" target="_blank">Download CV</a>
-                        <button type="button" class="btn-play" onclick="document.getElementById('portfolio').scrollIntoView({behavior: 'smooth'});">
-                            <span></span>
-                        </button>
-                        <h5 class="font-weight-normal text-white m-0 ml-4  d-sm-block  fade-right-element delay-4 text-dark">Watch My Work</h5> 
+                    <p class="hero__role intro" style="--i:4">
+                        <span class="typed-text-output" aria-live="polite"></span>
+                    </p>
+
+                    <div class="hero__actions intro" style="--i:5">
+                        <a href="./Anila Thomas Resume.pdf" class="btn btn--dark" download="Anila Thomas" target="_blank">
+                            <i class="fas fa-arrow-down"></i> Download CV
+                        </a>
+                        <a href="#portfolio" class="btn btn--ghost">
+                            Watch My Work <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <ul class="hero__social intro" style="--i:6" aria-label="Social links">
+                        <li><a href="https://github.com/forger234" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/anila-thomas-a31469276/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                        <li><a href="https://wa.me/918590826865/?text=Hai" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></li>
+                        <li><a href="https://www.instagram.com/_anila_142_" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+
+                <!-- 3D portrait: tilts with the pointer, icons float at different depths -->
+                <div class="hero__stage intro" style="--i:3" id="heroStage">
+                    <div class="hero__tilt" id="heroTilt">
+                        <div class="hero__frame">
+                            <img src="./ani.jpg" alt="Anila Thomas working at a laptop" width="864" height="1184" fetchpriority="high">
+                        </div>
+                        <span class="float-chip float-chip--1" aria-hidden="true"><i class="fab fa-python"></i></span>
+                        <!-- <span class="float-chip float-chip--2" aria-hidden="true"><i class="fas fa-brain"></i></span> -->
+                        <span class="float-chip float-chip--3" aria-hidden="true"><i class="fas fa-code"></i></span>
+                        <!-- <span class="float-chip float-chip--4" aria-hidden="true"><i class="fas fa-pen-nib"></i></span> -->
+                        <p class="hero__badge">
+                            <span class="hero__badge-dot"></span>
+                            Freelance: <strong id="freelanceBadge">Available</strong>
+                        </p>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
-    <!-- Header End -->
+        </section>
 
+        <!-- About -->
+        <section class="section" id="about">
+            <span class="ghost-word" data-drift aria-hidden="true">About</span>
+            <div class="wrap">
+                <header class="section__head">
+                    <span class="section__index reveal">01</span>
+                    <h2 class="section__title"><span class="mask"><span>About Me</span></span></h2>
+                </header>
 
-    <!-- About Start -->
-    <div class="container-fluid py-5 container2" id="about">
-        <div class="container" >
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white1 fade-up-element " style="-webkit-text-stroke: 2px #fff;">About</h1>
-                <h1 class="position-absolute text-uppercase text-primary fade-up-element delay-2">About Me</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-lg-5 pb-4 pb-lg-0">
-                    <img class="img-fluid rounded w-100" src="./ani2.jpg" alt="">
-                </div>
-                <div class="col-lg-7">
-                    <h3 class="mb-4 fade-up-element delay-3">I am Anila Thomas,</h3>
-                    <p class="fade-up-element delay-4" id="about_para"></p>
-                    <div class="row mb-3">
-                        <div class="col-sm-6 py-2 fade-up-element"><h6>Name: <span class="text-secondary">Anila Thomas</span></h6></div>
-                        <div class="col-sm-6 py-2 fade-up-element"><h6>Birthday: <span class="text-secondary">22 April 2004</span></h6></div>
-                        <div class="col-sm-6 py-2 fade-up-element delay-1"  ><h6>Degree: <span class="text-secondary" id="degree"></span></h6></div>
-                        <div class="col-sm-6 py-2 fade-up-element delay-1" ><h6>Experience: <span class="text-secondary" id="experience"></span></h6></div>
-                        <div class="col-sm-6 py-2 fade-up-element delay-2"><h6>Phone: <span class="text-secondary">+91-8590826865</span></h6></div>
-                        <div class="col-sm-6 py-2 fade-up-element delay-2"><h6>Email: <span class="text-secondary">anilathomas2019@gmail.com</span></h6></div>
-                        <div class="col-sm-6 py-2 fade-up-element delay-3"><h6>Address: <span class="text-secondary">Chirayath Athannikal(H),Thrissur</span></h6></div>
-                        <div class="col-sm-6 py-2 fade-up-element delay-3" ><h6>Freelance: <span class="text-secondary" id="freelance"></span></h6></div>
+                <div class="about">
+                    <div class="about__media">
+                        <div class="about__frame wipe">
+                            <img src="./ani2.jpg" alt="Portrait of Anila Thomas" width="864" height="1080" loading="lazy" data-parallax="-0.05">
+                        </div>
                     </div>
-                    <a href="https://mail.google.com/mail/u/0/?fs=1&to=anilathomas2019@gmail.com&su=Msg+from+Resume&body=Hello,&tf=cm" target="_blank" class="btn btn-outline-primary mr-4 fade-up-element delay-4">Hire Me</a>
-                    <a href="https://www.linkedin.com/in/anila-thomas-a31469276/" target="_blank" class="btn btn-outline-primary fade-up-element delay-4">Know Me More</a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- About End -->
 
+                    <div class="about__body">
+                        <h3 class="about__lead reveal">I am Anila Thomas,</h3>
+                        <p class="about__para reveal" id="about_para"></p>
 
-    <!-- Qualification Start -->
-    <div class="container-fluid py-5 container3" id="qualification">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white1 fade-up-element " style="-webkit-text-stroke: 2px #fff;">Quality</h1>
-                <h1 class="position-absolute text-uppercase text-primary fade-up-element delay-2">My Quality</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <h3 class="mb-4 fade-up-element delay-1">My Education</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2" id="education">
-                        
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h3 class="mb-4 fade-up-element delay-1">My Expericence</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2" id="my_exp">
-                        
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1 fade-up-element delay-2">App Developer</h5>
-                            <p class="mb-2 fade-up-element delay-3"><strong>UCE Thodupuzha</strong> | <small>2025 , January-March</small></p>
-                            <p class=" fade-up-element delay-4">Developed a smart mobile app to improve the public bus experience in Thodupuzha. It features real-time bus schedules with fares and travel durations, an AI chatbot for instant route and schedule queries, and a secure online seat booking system for express buses. The app also includes a local info hub highlighting landmarks and institutions, while allowing users to post reviews and suggest improvements—making it the ideal travel companion for daily commuters.</p>
+                        <ul class="stats reveal" id="stats">
+                            <li><strong data-count="0" id="statExp">0</strong><span>Experiences</span></li>
+                            <li><strong data-count="0" id="statProj">0</strong><span>Projects</span></li>
+                            <li><strong data-count="0" id="statSkill">0</strong><span>Core skills</span></li>
+                        </ul>
+
+                        <dl class="facts reveal">
+                            <div><dt>Name</dt><dd>Anila Thomas</dd></div>
+                            <div><dt>Birthday</dt><dd>22 April 2004</dd></div>
+                            <div><dt>Degree</dt><dd id="degree"></dd></div>
+                            <div><dt>Experience</dt><dd id="experience"></dd></div>
+                            <div><dt>Phone</dt><dd><a href="tel:+918590826865">+91-8590826865</a></dd></div>
+                            <div><dt>Email</dt><dd><a href="mailto:anilathomas2019@gmail.com">anilathomas2019@gmail.com</a></dd></div>
+                            <div><dt>Address</dt><dd>Chirayath Athannikal(H),Thrissur</dd></div>
+                            <div><dt>Freelance</dt><dd id="freelance"></dd></div>
+                        </dl>
+
+                        <div class="about__actions reveal">
+                            <a href="https://mail.google.com/mail/u/0/?fs=1&to=anilathomas2019@gmail.com&su=Msg+from+Resume&body=Hello,&tf=cm" target="_blank" rel="noopener" class="btn btn--dark">Hire Me</a>
+                            <a href="https://www.linkedin.com/in/anila-thomas-a31469276/" target="_blank" rel="noopener" class="btn btn--ghost">Know Me More <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
-    <!-- Qualification End -->
+        </section>
 
+        <!-- Experience & Education -->
+        <section class="section section--alt" id="qualification">
+            <span class="ghost-word" data-drift="-1" aria-hidden="true">Journey</span>
+            <div class="wrap">
+                <header class="section__head">
+                    <span class="section__index reveal">02</span>
+                    <h2 class="section__title"><span class="mask"><span>Experience</span></span></h2>
+                </header>
 
-    <!-- Skill Start -->
-    <div class="container-fluid py-5 container2" id="skill">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white1 fade-up-element " style="-webkit-text-stroke: 2px #fff;">Skills</h1>
-                <h1 class="position-absolute text-uppercase text-primary  fade-up-element delay-2">My Skills</h1>
+                <!-- cards stack on top of each other while scrolling -->
+                <ol class="stack" id="my_exp"></ol>
+
+                <header class="section__sub reveal">
+                    <h3>Education</h3>
+                </header>
+                <div class="edu" id="education"></div>
+
+                <header class="section__sub reveal">
+                    <h3>Certifications</h3>
+                </header>
+                <div class="certs" id="certifications"></div>
             </div>
-            <div class="row align-items-center" id="my_skills">
-                
-            </div>
-        </div>
-    </div>
-    <!-- Skill End -->
+        </section>
 
+        <!-- Skills (dark panel that zooms in) -->
+        <section class="section section--panel" id="skill">
+            <div class="panel" id="skillPanel">
+                <span class="ghost-word ghost-word--light" data-drift aria-hidden="true">Skills</span>
+                <div class="wrap">
+                    <header class="section__head section__head--light">
+                        <span class="section__index reveal">03</span>
+                        <h2 class="section__title"><span class="mask"><span>My Skills</span></span></h2>
+                    </header>
+                    <div class="skills" id="my_skills"></div>
 
-    <!-- Services Start -->
-    <div class="container-fluid pt-5 container3" id="service">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white1  fade-up-element" style="-webkit-text-stroke: 2px #fff;">Service</h1>
-                <h1 class="position-absolute text-uppercase text-primary fade-up-element delay-2">My Services</h1>
-            </div>
-            <div class="row pb-3" id="my_services">
-
-            </div>
-        </div>
-    </div>
-    <!-- Services End -->
-
-
-    <!-- Portfolio Start -->
-    <div class="container-fluid pt-5 pb-3 container2" id="portfolio">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white1  fade-up-element " style="-webkit-text-stroke: 2px #fff;">Projects</h1>
-                <h1 class="position-absolute text-uppercase text-primary fade-up-element delay-2">My Projects</h1>
-            </div>
-            <div class="row">
-                <div class="col-12 text-center mb-2">
-                    <ul class="list-inline mb-4" id="portfolio-flters">
-                    </ul>
+                    <header class="section__sub section__sub--light reveal">
+                        <h3>Toolkit</h3>
+                    </header>
+                    <div class="toolkit" id="my_tools"></div>
                 </div>
             </div>
-            <div class="row portfolio-container" id="my_projects">
-                 
+        </section>
+
+        <!-- Services -->
+        <section class="section" id="service">
+            <span class="ghost-word" data-drift="-1" aria-hidden="true">Services</span>
+            <div class="wrap">
+                <header class="section__head">
+                    <span class="section__index reveal">04</span>
+                    <h2 class="section__title"><span class="mask"><span>My Services</span></span></h2>
+                </header>
+                <div class="services" id="my_services"></div>
             </div>
-        </div>
-    </div>
-    <!-- Portfolio End -->
-    <!-- Contact Start -->
-    <div class="container-fluid py-5 container3" id="contact">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white1 fade-up-element" style="-webkit-text-stroke: 2px #fff;">Contact</h1>
-                <h1 class="position-absolute text-uppercase text-primary fade-up-element delay-2">Contact Me</h1>
+        </section>
+
+        <!-- Projects -->
+        <section class="section section--alt" id="portfolio">
+            <span class="ghost-word" data-drift aria-hidden="true">Projects</span>
+            <div class="wrap">
+                <header class="section__head">
+                    <span class="section__index reveal">05</span>
+                    <h2 class="section__title"><span class="mask"><span>My Projects</span></span></h2>
+                    <p class="section__hint reveal">Select a project to view it live or open the code.</p>
+                </header>
+                <div class="filters reveal" id="projectFilters" role="tablist" aria-label="Filter projects by category"></div>
+                <div class="projects" id="my_projects"></div>
+                <p class="projects__empty" id="projectsEmpty" hidden>No projects in this category yet.</p>
             </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="contact-form text-center">
-                        <div id="success"></div>
-                        <form name="sentMessage" id="contactForm" novalidate="novalidate">
-                            <div class="form-row">
-                                <div class="control-group col-sm-6 fade-up-element delay-1">
-                                    <input type="text" class="form-control p-4" id="name" placeholder="Your Name"
-                                        required="required" data-validation-required-message="Please enter your name" />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="control-group col-sm-6 fade-up-element delay-2">
-                                    <input type="email" class="form-control p-4" id="email" placeholder="Your Email"
-                                        required="required" data-validation-required-message="Please enter your email" />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                            </div>
-                            <div class="control-group fade-up-element delay-3">
-                                <input type="text" class="form-control p-4" id="subject" placeholder="Subject"
-                                    required="required" data-validation-required-message="Please enter a subject" />
-                                <p class="help-block text-danger"></p>
-                            </div>
-                            <div class="control-group fade-up-element delay-4">
-                                <textarea class="form-control py-3 px-4" rows="5" id="message" placeholder="Message"
-                                    required="required"
-                                    data-validation-required-message="Please enter your message"></textarea>
-                                <p class="help-block text-danger"></p>
-                            </div>
-                            <div>
-                                <button class="btn btn-outline-primary fade-up-element delay-1" type="submit" onclick="sendMail()" id="sendMessageButton">
-                                    Send Message
-                                </button>
-                            </div>
-                        </form>
-                    </div>
+
+            <!-- Shared Code / View menu -->
+            <div class="project-menu" id="projectMenu" role="menu" hidden>
+                <p class="project-menu__title" id="projectMenuTitle"></p>
+                <a class="project-menu__item" id="projectMenuView" role="menuitem" target="_blank" rel="noopener">
+                    <i class="fas fa-external-link-alt"></i>
+                    <span><strong>View</strong><small>Open the live site</small></span>
+                </a>
+                <a class="project-menu__item" id="projectMenuCode" role="menuitem" target="_blank" rel="noopener">
+                    <i class="fab fa-github"></i>
+                    <span><strong>Code</strong><small>Browse on GitHub</small></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <span class="ghost-word" data-drift="-1" aria-hidden="true">Contact</span>
+            <div class="wrap">
+                <header class="section__head">
+                    <span class="section__index reveal">06</span>
+                    <h2 class="section__title"><span class="mask"><span>Contact Me</span></span></h2>
+                </header>
+
+                <div class="contact">
+                    <aside class="contact__info">
+                        <a class="contact__row reveal" href="mailto:anilathomas2019@gmail.com">
+                            <i class="far fa-envelope"></i>
+                            <span><small>Email</small>anilathomas2019@gmail.com</span>
+                        </a>
+                        <a class="contact__row reveal" href="tel:+918590826865">
+                            <i class="fas fa-phone-alt"></i>
+                            <span><small>Phone</small>+91-8590826865</span>
+                        </a>
+                        <div class="contact__row reveal">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><small>Address</small>Chirayath Athannikal(H),Thrissur</span>
+                        </div>
+                    </aside>
+
+                    <form class="contact__form reveal" id="contactForm" novalidate>
+                        <div class="field-row">
+                            <label class="field">
+                                <span>Your Name</span>
+                                <input type="text" id="name" name="name" required autocomplete="name">
+                            </label>
+                            <label class="field">
+                                <span>Your Email</span>
+                                <input type="email" id="email" name="email" required autocomplete="email">
+                            </label>
+                        </div>
+                        <label class="field">
+                            <span>Subject</span>
+                            <input type="text" id="subject" name="subject" required>
+                        </label>
+                        <label class="field">
+                            <span>Message</span>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </label>
+                        <div class="contact__submit">
+                            <button class="btn btn--dark" type="submit" id="sendMessageButton">
+                                Send Message <i class="fas fa-paper-plane"></i>
+                            </button>
+                            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                        </div>
+                    </form>
                 </div>
             </div>
-        </div>
-    </div>
-    <!-- Contact End -->
+        </section>
+    </main>
 
-
-    <!-- Footer Start -->
-    <div class="container-fluid bg-primary7 text-white mt-5 py-5 px-sm-3 px-md-5">
-        <div class="container text-center py-5">
-            <div class="d-flex justify-content-center mb-4">
-                <a class="btn btn-light btn-social mr-2 fade-up-element delay-4" href="https://github.com/forger234" target="_blank"><i class="fab fa-github"></i></a>
-                <a class="btn btn-light btn-social mr-2 fade-up-element delay-3" href="https://wa.me/918590826865/?text=Hai" target="_blank"><i class="fab fa-whatsapp"></i></a>
-                <a class="btn btn-light btn-social mr-2 fade-up-element delay-2" href="https://www.linkedin.com/in/anila-thomas-a31469276/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                <a class="btn btn-light btn-social fade-up-element delay-1" href="https://www.instagram.com/_anila_142_" target="_blank"><i class="fab fa-instagram"></i></a>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer__cta">
+                <p class="footer__kicker">Have a project in mind?</p>
+                <a class="footer__big" href="mailto:anilathomas2019@gmail.com">
+                    Let's work together <i class="fas fa-arrow-right"></i>
+                </a>
             </div>
-            <!-- <div class="d-flex justify-content-center mb-3 fade-up-element delay-4">
-                <a class="text-white" href="#">Privacy</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">Terms</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">FAQs</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">Help</a>
-            </div> -->
-            <p class="m-0 fade-up-element">&copy; <a class="text-white font-weight-bold" href="#">Anila Thomas</a>. All Rights Reserved. <a class="text-white font-weight-bold"></a></p>
+            <div class="footer__inner">
+                <p class="footer__name">Anila Thomas<span class="dot">.</span></p>
+                <ul class="footer__social">
+                    <li><a href="https://github.com/forger234" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+                    <li><a href="https://wa.me/918590826865/?text=Hai" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></li>
+                    <li><a href="https://www.linkedin.com/in/anila-thomas-a31469276/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                    <li><a href="https://www.instagram.com/_anila_142_" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                </ul>
+                <p class="footer__copy">&copy; <span id="year"></span> Anila Thomas. All Rights Reserved.</p>
+            </div>
         </div>
-    </div>
-    <!-- Footer End -->
+    </footer>
 
-    <!-- Scroll to Bottom -->
-    <!-- <i class="fa fa-2x fa-angle-down text-white scroll-to-bottom"></i> -->
-
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-outline-dark px-0 back-to-top"><i class="fa fa-angle-double-up"></i></a>
-
-
-    <!-- JavaScript Libraries -->
-     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script> 
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-   
-
-    <!-- Contact Javascript File -->
-    <script src="./jqBootstrapValidation.min.js"></script>
-    <script src="./contact.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="./main.js"></script>
-    <!-- <script>
-        let dd="";
-        document.addEventListener('DOMContentLoaded', async () => {
-        try {
-    const homeRes=await fetch('./jsons/home.json').then(r => r.json());
-    dd =  homeRes.developer.join(', ');
-    document.getElementById('developer').innerHTML = dd;
-    console.log(dd);
-} catch (error) {
-    console.error('Error fetching home.json:', error);
-}
-            document.getElementById('developer').textContent = dd;
-});
-  const roles = dd.split(',').map(item => item.trim()).filter(Boolean);
-
-  new Typed('#typed-output', {
-    strings: roles,
-    typeSpeed: 50,
-    backSpeed: 30,
-    backDelay: 1500,
-    loop: true
-  });
-</script> -->
-
+    <a href="#home" class="to-top" id="toTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+    <div class="cursor-tag" id="cursorTag" aria-hidden="true">Open <i class="fas fa-arrow-right"></i></div>
 </body>
-
 </html>
