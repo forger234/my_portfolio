@@ -14,18 +14,19 @@
     }
 ],
 "my_exp":[
+     {
+        "title":"AI Engineer Intern",
+        "organization":"Neuva Innovation LLP",
+        "year":"May 2026-July 2026",
+        "description":"During my internship at Neu Build, I contributed to the development of AI and cloud-based applications, including the Kavone Expense Tracker, AI Humanizer, and Dumb Deaf Sign Language Translator. I built backend APIs, integrated AWS cloud services, developed AI-powered document processing pipelines, and implemented computer vision and DL models using Python. This experience strengthened my skills in full-stack development, machine learning and cloud computing."
+    },
     {
         "title":"Software Development Intern",
         "organization":"NarrowLabs Private Limited",
         "year":"June 2025-August 2025",
         "description":"As an intern at Narrowlabs, I contributed to chatbot development, system management, and enhancing front-end interfaces. I worked on building and deploying resume portals using AWS, gaining hands-on experience with cloud computing, API creation, and AWS services like Lambda functions. This role deepened my understanding of scalable web solutions and sharpened my skills in both backend and frontend development within a cloud environment."
-    },
-    {
-        "title":"AI Engineer Intern",
-        "organization":"Neuva Innovation LLP",
-        "year":"May 2026-July 2026",
-        "description":"During my internship at Neu Build, I contributed to the development of AI and cloud-based applications, including the Kavone Expense Tracker, AI Humanizer, and Dumb Deaf Sign Language Translator. I built backend APIs, integrated AWS cloud services, developed AI-powered document processing pipelines, and implemented computer vision and DL models using Python. This experience strengthened my skills in full-stack development, machine learning and cloud computing."
     }
+   
 ]
 
 }
