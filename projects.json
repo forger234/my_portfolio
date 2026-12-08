@@ -1,0 +1,78 @@
+{
+    "_note": "For each project: 'code' = GitHub repository URL, 'live' = hosted site URL. Leave a field as an empty string if it does not exist yet; the matching option is then shown as unavailable. 'category' lists the filter tabs a project appears under; the tabs are shown in the order of 'categories'.",
+    "categories": ["AI / ML", "Python", "Web", "Mobile"],
+    "my_projects": [
+        {
+            "description": "Breast Cancer Detection",
+            "image": "healthcare.jpg",
+            "tags": ["Python", "TensorFlow", "CNN", "ResNet-18", "EfficientNet-B0"],
+            "code": "https://github.com/forger234/Breast_Cancer_Detection",
+            "live": "",
+            "category": ["AI / ML", "Python"]
+        },
+        {
+            "description": "Health Prediction System",
+            "image": "health_prediction.png",
+            "tags": ["Python", "Flask", "SQLite", "Gemini API", "LLM"],
+            "code": "https://github.com/forger234/health-prediction-system-ai",
+            "live": "",
+            "category": ["AI / ML", "Python", "Web"]
+        },
+        {
+            "description": "Air Canvas – Real-Time Gesture Drawing",
+            "image": "air_canvas.png",
+            "tags": ["Python", "OpenCV", "MediaPipe"],
+            "code": "",
+            "live": "",
+            "category": ["AI / ML", "Python"]
+        },
+        {
+            "description": "AI Chatbot",
+            "image": "project3.jpg",
+            "tags": [],
+            "code": "https://github.com/forger234/Chatbot",
+            "live": "",
+            "category": ["AI / ML", "Python"]
+        },
+        {
+            "description": "Stone Paper Scissor(human Vs AI)",
+            "image": "stone_paper_scissor.png",
+            "tags": [],
+            "code": "https://github.com/forger234/rock-paper-scissors-ai",
+            "live": "",
+            "category": ["AI / ML", "Python"]
+        },
+        {
+            "description": "Text To Handwritten Notes",
+            "image": "project8.jpg",
+            "tags": ["Python", "Pillow", "PDF Processing", "Image Rendering"],
+            "code": "https://github.com/forger234/Text-To-Handwritten-Notes",
+            "live": "",
+            "category": ["Python"]
+        },
+        {
+            "description": "Sahasam – Web-Based Adventure Game (Prototype)",
+            "image": "sahasam.png",
+            "tags": ["Phaser 3", "AWS Lambda", "DynamoDB"],
+            "code": "https://github.com/forger234/Sahasam-Game",
+            "live": "",
+            "category": ["Web"]
+        },
+        {
+            "description": "AI for Everyone",
+            "image": "ai_for.png",
+            "tags": ["HTML", "CSS", "JavaScript"],
+            "code": "https://github.com/forger234/Ai_4_Everyone",
+            "live": "https://forger234.github.io/Ai_4_Everyone/",
+            "category": ["Web"]
+        },
+        {
+            "description": "Double Bell Bus App",
+            "image": "project2.jpg",
+            "tags": ["Flutter", "Firebase", "Generative AI"],
+            "code": "https://github.com/aleena6678/doublebell_bus_app",
+            "live": "",
+            "category": ["Mobile", "AI / ML"]
+        }
+    ]
+}

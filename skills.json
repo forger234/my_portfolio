@@ -1,0 +1,81 @@
+{
+    "my_skills": [
+        {
+            "name": "PYTHON/DJANGO",
+            "proficiency": 90
+        },
+        {
+            "name": "C/C++",
+            "proficiency": 95
+        },
+        {
+            "name": "JAVA/OOPS",
+            "proficiency": 60
+        },
+        {
+            "name": "UI/UX DESIGNING",
+            "proficiency": 90
+        },
+        {
+            "name": "NLP/OPENCV",
+            "proficiency": 50
+        },
+        {
+            "name": "HTML/CSS/JS",
+            "proficiency": 95
+        },
+        {
+            "name": "AI/ML",
+            "proficiency": 75
+        },
+        {
+            "name": "AWS",
+            "proficiency": 65
+        }
+    ],
+    "my_tools": [
+        {
+            "category": "Languages",
+            "icon": "fas fa-code",
+            "items": [
+                "Python",
+                "SQL",
+                "JavaScript",
+                "Java",
+                "C++"
+            ]
+        },
+        {
+            "category": "AI & ML",
+            "icon": "fas fa-brain",
+            "items": [
+                "TensorFlow",
+                "PyTorch",
+                "Scikit-learn",
+                "OpenCV",
+                "Hugging Face"
+            ]
+        },
+        {
+            "category": "Web & Backend",
+            "icon": "fas fa-layer-group",
+            "items": [
+                "Django",
+                "Flask",
+                "REST APIs",
+                "Flutter"
+            ]
+        },
+        {
+            "category": "Cloud & Tools",
+            "icon": "fas fa-cloud",
+            "items": [
+                "AWS",
+                "Firebase",
+                "MySQL",
+                "Git",
+                "Figma"
+            ]
+        }
+    ]
+}
