@@ -22,8 +22,8 @@
             "description": "Air Canvas – Real-Time Gesture Drawing",
             "image": "air_canvas.png",
             "tags": ["Python", "OpenCV", "MediaPipe"],
-            "code": "https://github.com/forger234/air_canvas",
-            "live": "https://forger234.github.io/air_canvas/",
+            "code": "",
+            "live": "",
             "category": ["AI / ML", "Python"]
         },
         {
@@ -55,7 +55,7 @@
             "image": "sahasam.png",
             "tags": ["Phaser 3", "AWS Lambda", "DynamoDB"],
             "code": "https://github.com/forger234/Sahasam-Game",
-            "live": "https://godsonmd.github.io/Sahasam-Game/Front_Page.html",
+            "live": "",
             "category": ["Web"]
         },
         {
