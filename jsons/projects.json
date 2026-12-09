@@ -22,8 +22,8 @@
             "description": "Air Canvas – Real-Time Gesture Drawing",
             "image": "images/air_canvas.png",
             "tags": ["Python", "OpenCV", "MediaPipe"],
-            "code": "",
-            "live": "",
+            "code": "https://github.com/forger234/air_canvas",
+            "live": "https://github.com/forger234/air_canvas/",
             "category": ["AI / ML", "Python"]
         },
         {
