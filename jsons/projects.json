@@ -1,6 +1,6 @@
 {
     "_note": "For each project: 'code' = GitHub repository URL, 'live' = hosted site URL. Leave a field as an empty string if it does not exist yet; the matching option is then shown as unavailable. 'category' lists the filter tabs a project appears under; the tabs are shown in the order of 'categories'.",
-    "categories": ["AI / ML", "Python", "Web", "Mobile"],
+    "categories": ["AI / ML", "Python", "Web", "App"],
     "my_projects": [
         {
             "description": "Breast Cancer Detection",
