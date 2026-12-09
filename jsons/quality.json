@@ -4,12 +4,12 @@
             "degrees": "Graduate In CSE",
             "institution": "University of College of Engineering, Thodupuzha",
             "year": "2022 - 2026 (CGPA:7.63)",
-            "description": "Studied core subjects like Data Structures, Algorithms, Computer Networks, Operating Systems, and DBMS, while gaining proficiency in C, C++, Java, and Python. As Joint Convenor of the Robotics Club for a year, led team coordination and project management, enhancing leadership, collaboration, and technical problem-solving skills through successful robotics initiatives."
+            "description": "Studied core subjects like Data Structures, Algorithms, Computer Networks, Operating Systems, and DBMS, while gaining proficiency in C, C++, Java, and Python. As Convenor of the Robotics Club for a one and half year, led team coordination and project management, enhancing leadership, collaboration, and technical problem-solving skills through successful robotics initiatives."
         },
         {
             "degrees": "Higher Secondary Education",
             "institution": "St. Aloysius Higher Secondary School, Thrissur",
-            "year": "2020 - 2022 (94%)",
+            "year": "2020 - 2022 (92.58%)",
             "description": "Completed Higher Secondary Education with a focus on Computer Science, Mathematics, and Physics. Achieved strong academic performance while actively participating in extracurricular activities such as coding competitions and tech clubs, which helped develop problem-solving skills and a passion for technology."
         }
     ],
@@ -23,8 +23,8 @@
         {
             "title": "AI Engineer Intern",
             "organization": "Neuva Innovation LLP",
-            "year": "May 2026-July 2026",
-            "description": "During my internship at Neu Build, I contributed to the development of AI and cloud-based applications, including the Kavone Expense Tracker, AI Humanizer, and Dumb Deaf Sign Language Translator. I built backend APIs, integrated AWS cloud services, developed AI-powered document processing pipelines, and implemented computer vision and DL models using Python. This experience strengthened my skills in full-stack development, machine learning and cloud computing."
+            "year": "May 2026-Oct 2026",
+            "description": "During my internship at Neuvs Build, I contributed to the development of AI and cloud-based applications, including the Kavone Expense Tracker. I built backend APIs, integrated AWS cloud services like Lambda functions, aws cognito,Dynamo DB. This experience strengthened my skills in full-stack development and cloud computing."
         },
         {
             "title": "Software Development Intern",
@@ -39,23 +39,39 @@
             "issuer": "Anthropic",
             "year": "2026"
         },
-        {
-            "title": "Generative AI for Healthcare",
-            "issuer": "Google Cloud",
-            "year": "2025"
-        },
-        {
-            "title": "One Million Prompters",
-            "issuer": "",
-            "year": "2025"
-        },
+        
         {
             "title": "Python for Data Science",
             "issuer": "NPTEL",
             "year": "2024"
         },
         {
-            "title": "Python",
+            "title": "Prompt Engineering(One million Prompter)",
+            "issuer": "Dubai Future Foundation",
+            "year": "2025"
+        },
+        {
+            "title": "Generative AI for Healthcare",
+            "issuer": "Google Cloud",
+            "year": "2025"
+        },
+        {
+            "title": "Introduction to Generative AI",
+            "issuer": "AWS",
+            "year": "2026"
+        },
+        {
+            "title": "Certificate of Completion(Java)",
+            "issuer": "Brototype",
+            "year": "2024"
+        },
+        {
+            "title": "UI/UX",
+            "issuer": "Simplilearn",
+            "year": "2026"
+        },
+        {
+            "title": "Python,SQL",
             "issuer": "HackerRank",
             "year": "2025"
         }
