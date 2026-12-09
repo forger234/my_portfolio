@@ -312,23 +312,26 @@ function renderProjects(list, categories = []) {
         return `
         <article class="project reveal reveal--rise" data-index="${i}"
                  data-cats="${escapeHTML((item.category || []).join("|"))}">
-            <button type="button" class="project__hit" aria-haspopup="menu"
-                    aria-label="${escapeHTML(item.description)} — open options">
-                <div class="project__media">
-                    <img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.description)}" loading="lazy">
-                    <span class="project__cue"><i class="fas fa-ellipsis-h"></i></span>
-                </div>
-                <div class="project__body">
-                    <span class="project__num">${pad2(i + 1)}</span>
-                    <h3 class="project__title">${escapeHTML(item.description)}</h3>
-                    ${tags ? `<ul class="project__tags">${tags}</ul>` : ""}
-                    <span class="project__links">
-                        <span class="${item.live ? "" : "is-off"}"><i class="fas fa-external-link-alt"></i> View</span>
-                        <span class="${item.code ? "" : "is-off"}"><i class="fab fa-github"></i> Code</span>
-                    </span>
+            <div class="project__hit">
+                <button type="button" class="project__trigger" aria-haspopup="menu"
+                        aria-label="${escapeHTML(item.description)} — open options">
+                    <div class="project__media">
+                        <img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.description)}" loading="lazy">
+                        <span class="project__cue"><i class="fas fa-ellipsis-h"></i></span>
+                    </div>
+                    <div class="project__body">
+                        <span class="project__num">${pad2(i + 1)}</span>
+                        <h3 class="project__title">${escapeHTML(item.description)}</h3>
+                        ${tags ? `<ul class="project__tags">${tags}</ul>` : ""}
+                    </div>
+                </button>
+                <!-- direct links: View opens the hosted site, Code opens GitHub -->
+                <div class="project__links">
+                    ${projectLink(item.live, "fas fa-external-link-alt", "View", "Not hosted yet")}
+                    ${projectLink(item.code, "fab fa-github", "Code", "Repository not linked yet")}
                 </div>
                 <span class="glare" aria-hidden="true"></span>
-            </button>
+            </div>
         </article>`;
     }).join("");
 
@@ -348,6 +351,13 @@ function renderProjects(list, categories = []) {
     setupProjectMenu(list);
     setupProjectFilters(list, categories);
     setupCursorTag();
+}
+
+/* a project's View / Code link, or a greyed-out label when the URL is missing */
+function projectLink(url, icon, label, offText) {
+    return url
+        ? `<a class="project__link" href="${escapeHTML(url)}" target="_blank" rel="noopener"><i class="${icon}"></i>${label}</a>`
+        : `<span class="project__link is-off" title="${offText}"><i class="${icon}"></i>${label}</span>`;
 }
 
 /* ---------- "Code / View" popover for projects ---------- */
@@ -403,7 +413,7 @@ function setupProjectMenu(projects) {
     };
 
     $("#my_projects").addEventListener("click", (e) => {
-        const button = e.target.closest(".project__hit");
+        const button = e.target.closest(".project__trigger");
         if (!button) return;
         e.stopPropagation();
         const project = projects[Number(button.closest(".project").dataset.index)];
@@ -456,7 +466,7 @@ function setupCursorTag() {
         raf = Math.abs(tx - x) + Math.abs(ty - y) > 0.3 ? requestAnimationFrame(loop) : null;
     };
 
-    $$("#my_projects .project__hit").forEach((card) => {
+    $$("#my_projects .project__trigger").forEach((card) => {
         card.addEventListener("pointerenter", (e) => {
             x = tx = e.clientX; y = ty = e.clientY;
             tag.classList.add("is-visible");
