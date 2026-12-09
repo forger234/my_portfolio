@@ -26,14 +26,7 @@
             "live": "https://forger234.github.io/air_canvas/",
             "category": ["AI / ML", "Python"]
         },
-        {
-            "description": "AI Chatbot",
-            "image": "project3.jpg",
-            "tags": [],
-            "code": "https://github.com/forger234/Chatbot",
-            "live": "",
-            "category": ["AI / ML", "Python"]
-        },
+      
         {
             "description": "Stone Paper Scissor(human Vs AI)",
             "image": "images/stone_paper_scissor.png",
