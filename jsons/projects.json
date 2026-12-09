@@ -60,7 +60,7 @@
         },
         {
             "description": "AI for Everyone",
-            "image": "ai_for.png",
+            "image": "images/ai_for.png",
             "tags": ["HTML", "CSS", "JavaScript"],
             "code": "https://github.com/forger234/Ai_4_Everyone",
             "live": "https://forger234.github.io/Ai_4_Everyone/",
