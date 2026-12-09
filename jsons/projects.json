@@ -52,7 +52,7 @@
         },
         {
             "description": "Sahasam – Web-Based Adventure Game (Prototype)",
-            "image": "sahasam.png",
+            "image": "/images/sahasam.png",
             "tags": ["Phaser 3", "AWS Lambda", "DynamoDB"],
             "code": "https://github.com/forger234/Sahasam-Game",
             "live": "",
