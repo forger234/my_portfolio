@@ -69,7 +69,7 @@
         {
             "description": "Double Bell Bus App",
             "image": "project2.jpg",
-            "tags": ["Flutter", "Firebase", "Generative AI"],
+            "tags": ["Flutter", "Firebase"],
             "code": "https://github.com/aleena6678/doublebell_bus_app",
             "live": "",
             "category": ["Mobile", "AI / ML"]
