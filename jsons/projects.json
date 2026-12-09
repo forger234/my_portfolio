@@ -4,7 +4,7 @@
     "my_projects": [
         {
             "description": "Breast Cancer Detection",
-            "image": "healthcare.jpg",
+            "image": "images/healthcare(2).jpg",
             "tags": ["Python", "TensorFlow", "CNN", "ResNet-18", "EfficientNet-B0"],
             "code": "https://github.com/forger234/Breast_Cancer_Detection",
             "live": "",
