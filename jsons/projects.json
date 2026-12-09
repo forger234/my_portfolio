@@ -20,7 +20,7 @@
         },
         {
             "description": "Air Canvas – Real-Time Gesture Drawing",
-            "image": "air_canvas.png",
+            "image": "images/air_canvas.png",
             "tags": ["Python", "OpenCV", "MediaPipe"],
             "code": "",
             "live": "",
