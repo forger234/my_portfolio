@@ -3,6 +3,11 @@
    Content is loaded from ./jsons/*.json and rendered into the page.
    ========================================================================== */
 
+/* Contact form delivery.
+   Web3Forms is used when WEB3FORMS_ACCESS_KEY is filled in (get a free key at https://web3forms.com
+   with the inbox the messages should go to). While it is empty, the form falls back to EmailJS. */
+const WEB3FORMS_ACCESS_KEY = "08d62e01-09bf-4672-b9f2-d86ea082990c";
+
 const EMAILJS_PUBLIC_KEY = "mOaTYdWFtPk7sb_9Y";
 const EMAILJS_SERVICE = "service_riodep5";
 const EMAILJS_TEMPLATE = "template_n48rkyl";
@@ -698,7 +703,30 @@ function setupContact() {
     const status = $("#formStatus");
     const button = $("#sendMessageButton");
 
-    if (window.emailjs) emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+    const useWeb3Forms = WEB3FORMS_ACCESS_KEY.trim() !== "";
+    if (!useWeb3Forms && window.emailjs) emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+
+    // Web3Forms: one JSON request, the message lands straight in the inbox
+    const sendWithWeb3Forms = async (params) => {
+        const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify({
+                access_key: WEB3FORMS_ACCESS_KEY.trim(),
+                subject: `Portfolio: ${params.subject}`,
+                from_name: "Portfolio contact form",
+                replyto: params.email,
+                name: params.name,
+                email: params.email,
+                message: `Subject: ${params.subject}\n\n${params.message}`,
+                botcheck: params.botcheck
+            })
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok || !result.success) {
+            throw { status: response.status, text: result.message || "Web3Forms request failed" };
+        }
+    };
 
     form.addEventListener("submit", async (e) => {
         e.preventDefault();
@@ -717,18 +745,23 @@ function setupContact() {
             subject: $("#subject").value.trim(),
             message: $("#message").value.trim()
         };
+        const botcheck = form.elements.botcheck ? form.elements.botcheck.checked : false;
+        if (botcheck) return; // hidden field only a bot would tick
 
         button.disabled = true;
         status.textContent = "Sending…";
         try {
-            await emailjs.send(EMAILJS_SERVICE, EMAILJS_TEMPLATE, params);
+            if (useWeb3Forms) await sendWithWeb3Forms({ ...params, botcheck });
+            else await emailjs.send(EMAILJS_SERVICE, EMAILJS_TEMPLATE, params);
             status.textContent = "Thank you! Your message has been sent.";
             status.classList.add("is-success");
             form.reset();
             form.classList.remove("was-validated");
         } catch (err) {
-            console.error(err);
-            status.textContent = "Sorry, the message could not be sent. Please email me directly.";
+            // EmailJS gives the real reason in status/text (e.g. 412 = the Gmail link in EmailJS expired)
+            console.error(useWeb3Forms ? "Web3Forms error:" : "EmailJS error:", err && err.status, err && err.text, err);
+            status.innerHTML = 'Sorry, the message could not be sent. Please email me directly at ' +
+                '<a href="mailto:anilathomas2019@gmail.com">anilathomas2019@gmail.com</a>.';
             status.classList.add("is-error");
         } finally {
             button.disabled = false;

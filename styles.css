@@ -1372,6 +1372,8 @@ a.contact__row:hover { border-color: var(--ink); translate: 6px 0; }
 .form-status { font-size: 14px; color: var(--muted); }
 .form-status.is-success { color: #2f7a4b; }
 .form-status.is-error { color: #b3423a; }
+.form-status a { color: inherit; text-decoration: underline; font-weight: 500; }
+.botcheck { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 
 @media (max-width: 900px) { .contact { grid-template-columns: 1fr; gap: 32px; } }
 @media (max-width: 560px) {
