@@ -36,8 +36,8 @@
         },
         {
             "description": "Stone Paper Scissor(human Vs AI)",
-            "image": "stone_paper_scissor.png",
-            "tags": [],
+            "image": "images/stone_paper_scissor.png",
+            "tags": ["Python", "OpenCV", "MediaPipe"],
             "code": "https://github.com/forger234/rock-paper-scissors-ai",
             "live": "",
             "category": ["AI / ML", "Python"]
